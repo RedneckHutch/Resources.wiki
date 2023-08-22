@@ -1,6 +1,3 @@
-Welcome to the Resources wiki!
-# Windows Local Administrator Password Solution (Windows LAPS)
-
 ## What is it used for?
 LAPS is used for automatically managing and backs up the password of a local administrator account, both on Azure Activer directory or Window Server active directory. It can also be used for automatically backing up and restoring the Directory Services Restore Mode (DSRM) account password of on domain controllers.
 
