@@ -24,3 +24,19 @@ Using PowerShell v5, we can check the digital signature on the DLL:
 ```Get-AuthenticodeSignature 'c:\program files\LAPS\CSE\Admpwd.dll'```
 
 ## Use Windows LAPS event logs
+
+### View the event log
+- To view the Windows LAPS event log channel, in Windows Server Event Viewer, go to Applications and Services > Logs > Microsoft > Windows > LAPS > Operational.
+
+![LAPS-EventViewer](https://github.com/RedneckHutch/Resources/assets/45398651/5cec6dfd-51c7-4143-ad05-d8fd002788b4)
+
+### Key events
+It's important to be aware of some key Windows LAPS events and how to view them in the event logs:
+
+- Policy processing start and end events
+- Policy configuration details
+- Password update confirmation events
+- Blocked external password modification request
+- Post-authentication-action related events
+
+[Additional Information](https://learn.microsoft.com/en-us/windows-server/identity/laps/laps-management-event-log) 
