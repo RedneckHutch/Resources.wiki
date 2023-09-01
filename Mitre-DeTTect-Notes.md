@@ -5,3 +5,6 @@ Building the image yourself
 
 Generating json for groups:
 ```python3 dettect.py g -g input/Sus-PS-Script.yaml```
+
+Generating Json from data sources: 
+```python3 dettect.py ds -fd input/data-source-sample.yaml -l --health```
