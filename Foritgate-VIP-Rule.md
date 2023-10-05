@@ -3,7 +3,7 @@
 * In the web interface, go to Policy & Objects > Virtual IPs.
 * Click on the Create New button.
 * Configure the VIP settings as follows:
-* * Name: Give your VIP a name (e.g., My_Port_Forwarding).
+  - Name: Give your VIP a name (e.g., My_Port_Forwarding).
 External Interface: Select the interface where the traffic will be coming in (e.g., WAN1).
 Type: Select Static NAT.
 External IP Address/Range: Enter the source IP you want to forward. (e.g., x.x.x.x). 
