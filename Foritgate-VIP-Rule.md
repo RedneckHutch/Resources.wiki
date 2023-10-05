@@ -17,13 +17,13 @@
 * Go to the "Policy & Objects" menu and select "IPv4 Policy."
 * Click on the "Create New" button to create a new policy.
 * Configure the policy settings as follows:
-* Incoming Interface: Select the external interface (e.g., WAN).
-* Outgoing Interface: Select the internal interface where the internal device is connected.
-* Source: Set it to "Any" or specify the source address if needed.
-* Destination: Set it to the VIP you created (LogForwardingVIP).
-* Service: Choose "ALL" or specify the service as needed (in this case, 5143 for syslog).
-* Action: Allow.
-  - Click "OK" to save the policy.
-*Apply and Save Configuration:
+  - Incoming Interface: Select the external interface (e.g., WAN).
+  - Outgoing Interface: Select the internal interface where the internal device is connected.
+  - Source: Set it to "Any" or specify the source address if needed.
+  - Destination: Set it to the VIP you created (LogForwardingVIP).
+  - Service: Choose "ALL" or specify the service as needed (in this case, 5143 for syslog).
+  - Action: Allow.
+* Click "OK" to save the policy.
+* Apply and Save Configuration:
   - After creating the Virtual IP and firewall policy, make sure to apply and save the configuration changes. In the web interface, you can usually find these options in the top-right corner.
 
