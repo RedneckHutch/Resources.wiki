@@ -1,16 +1,16 @@
 # Create a Virtual IP (VIP):
-- Log in to the FortiGate web interface or use the command-line interface (CLI).
-- In the web interface, go to Policy & Objects > Virtual IPs.
-- Click on the Create New button.
-- Configure the VIP settings as follows:
+* Log in to the FortiGate web interface or use the command-line interface (CLI).
+* In the web interface, go to Policy & Objects > Virtual IPs.
+* Click on the Create New button.
+* Configure the VIP settings as follows:
 * * Name: Give your VIP a name (e.g., My_Port_Forwarding).
--- External Interface: Select the interface where the traffic will be coming in (e.g., WAN1).
--- Type: Select Static NAT.
--- External IP Address/Range: Enter the source IP you want to forward. (e.g., x.x.x.x). 
--- Mapped IP Address: Enter the destination IP (e.g., x.x.x.x). This is the IP address of the sensor
--- Port Forwarding: Enabled.
--- External Service Port: 5143 (the port logs are coming in on).
--- Mapped Port: 5143 (the port logs should be forwarded to on the internal device).
+External Interface: Select the interface where the traffic will be coming in (e.g., WAN1).
+Type: Select Static NAT.
+External IP Address/Range: Enter the source IP you want to forward. (e.g., x.x.x.x). 
+Mapped IP Address: Enter the destination IP (e.g., x.x.x.x). This is the IP address of the sensor
+Port Forwarding: Enabled.
+External Service Port: 5143 (the port logs are coming in on).
+Mapped Port: 5143 (the port logs should be forwarded to on the internal device).
 e. Click OK to create the VIP.
 2.	Create a Firewall Policy:
 •	Now, you need to create a firewall policy to allow traffic from external IP address to the VIP.
